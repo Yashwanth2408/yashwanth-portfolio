@@ -5,6 +5,7 @@ Development notes, research, and planning entries.
 ## Log
 
 - [2026-12-18] profiled animation performance — isolating layout shifts from card grid
+- [2026-12-18] profiled animation performance — isolating layout shifts from card grid
 - [2026-12-11] noted loading skeleton pattern needed for projects grid on slow connections
 - [2026-11-05] researched adding GitHub contribution stats widget to home section
 - [2026-11-05] researched adding GitHub contribution stats widget to home section
